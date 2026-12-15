@@ -19,6 +19,9 @@
   <sub>▶ <b>Start here:</b> <a href="https://www.youtube.com/watch?v=Ab4CWEE7f7k">SOLID Principles in C#: What They Are, and How to Revise Them Before an Interview</a> · <a href="https://www.youtube.com/playlist?list=PLZ1Ge2ttG5Uw">the whole playlist</a></sub>
 </p>
 
+> [!TIP]
+> **Revising Git as well?** Watch the [Git Tutorial: Beginner to Advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ): every command on Windows Command Prompt, from your first commit to senior topics. The written tutorial and all the answers are in [Git-Tutorial-Interview-Questions](https://github.com/andikatjacobdennis/Git-Tutorial-Interview-Questions).
+
 ## SOLID at a glance
 
 <picture>
