@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="1000" height="310" role="img" aria-labelledby="t d">
+  <title id="t">SOLID at a glance</title>
+  <desc id="d">S, Single Responsibility: a class has one reason to change. O, Open/Closed: add new behaviour without editing code that works. L, Liskov Substitution: a subtype must work wherever its base type works. I, Interface Segregation: depend only on the methods you use. D, Dependency Inversion: depend on abstractions, not on details.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .name { font-size: 15px; font-weight: 600; }
+    .rule { font-size: 13.5px; }
+    .small { font-size: 12.5px; fill: #59636e; }
+    .head { font-size: 17px; font-weight: 700; }
+    .num { font-size: 13px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <g>
+    <rect x="20" y="20" width="176" height="270" rx="14" fill="#ffebe9" stroke="#cf222e" stroke-width="2"/>
+    <circle cx="108" cy="80" r="34" fill="#cf222e"/>
+    <text x="108" y="94" text-anchor="middle" font-size="40" font-weight="800" style="fill:#ffffff">S</text>
+    <text class="name" x="108" y="150" text-anchor="middle">Single</text>
+    <text class="name" x="108" y="170" text-anchor="middle">Responsibility</text>
+    <line x1="50" y1="186" x2="166" y2="186" stroke="#cf222e" stroke-opacity="0.5"/>
+    <text class="rule" x="108" y="212" text-anchor="middle">A class has one</text>
+    <text class="rule" x="108" y="232" text-anchor="middle">reason to change.</text>
+  </g>
+  <g>
+    <rect x="214" y="20" width="176" height="270" rx="14" fill="#fff1e5" stroke="#bc4c00" stroke-width="2"/>
+    <circle cx="302" cy="80" r="34" fill="#bc4c00"/>
+    <text x="302" y="94" text-anchor="middle" font-size="40" font-weight="800" style="fill:#ffffff">O</text>
+    <text class="name" x="302" y="150" text-anchor="middle">Open/Closed</text>
+    <line x1="244" y1="186" x2="360" y2="186" stroke="#bc4c00" stroke-opacity="0.5"/>
+    <text class="rule" x="302" y="212" text-anchor="middle">Add new behaviour</text>
+    <text class="rule" x="302" y="232" text-anchor="middle">without editing</text>
+    <text class="rule" x="302" y="252" text-anchor="middle">code that works.</text>
+  </g>
+  <g>
+    <rect x="408" y="20" width="176" height="270" rx="14" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+    <circle cx="496" cy="80" r="34" fill="#1a7f37"/>
+    <text x="496" y="94" text-anchor="middle" font-size="40" font-weight="800" style="fill:#ffffff">L</text>
+    <text class="name" x="496" y="150" text-anchor="middle">Liskov</text>
+    <text class="name" x="496" y="170" text-anchor="middle">Substitution</text>
+    <line x1="438" y1="186" x2="554" y2="186" stroke="#1a7f37" stroke-opacity="0.5"/>
+    <text class="rule" x="496" y="212" text-anchor="middle">A subtype must</text>
+    <text class="rule" x="496" y="232" text-anchor="middle">work wherever its</text>
+    <text class="rule" x="496" y="252" text-anchor="middle">base type works.</text>
+  </g>
+  <g>
+    <rect x="602" y="20" width="176" height="270" rx="14" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+    <circle cx="690" cy="80" r="34" fill="#0969da"/>
+    <text x="690" y="94" text-anchor="middle" font-size="40" font-weight="800" style="fill:#ffffff">I</text>
+    <text class="name" x="690" y="150" text-anchor="middle">Interface</text>
+    <text class="name" x="690" y="170" text-anchor="middle">Segregation</text>
+    <line x1="632" y1="186" x2="748" y2="186" stroke="#0969da" stroke-opacity="0.5"/>
+    <text class="rule" x="690" y="212" text-anchor="middle">Depend only on</text>
+    <text class="rule" x="690" y="232" text-anchor="middle">the methods</text>
+    <text class="rule" x="690" y="252" text-anchor="middle">you use.</text>
+  </g>
+  <g>
+    <rect x="796" y="20" width="176" height="270" rx="14" fill="#fbefff" stroke="#8250df" stroke-width="2"/>
+    <circle cx="884" cy="80" r="34" fill="#8250df"/>
+    <text x="884" y="94" text-anchor="middle" font-size="40" font-weight="800" style="fill:#ffffff">D</text>
+    <text class="name" x="884" y="150" text-anchor="middle">Dependency</text>
+    <text class="name" x="884" y="170" text-anchor="middle">Inversion</text>
+    <line x1="826" y1="186" x2="942" y2="186" stroke="#8250df" stroke-opacity="0.5"/>
+    <text class="rule" x="884" y="212" text-anchor="middle">Depend on</text>
+    <text class="rule" x="884" y="232" text-anchor="middle">abstractions,</text>
+    <text class="rule" x="884" y="252" text-anchor="middle">not on details.</text>
+  </g>
+</svg>

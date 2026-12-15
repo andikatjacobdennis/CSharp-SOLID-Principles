@@ -1,12 +1,17 @@
 # Dependency Inversion Principle
 
+<sub>[↑ All 5 principles](../README.md#the-lessons) · [← Interface Segregation Principle](../InterfaceSegregation)</sub>
+
+<a href="https://www.youtube.com/watch?v=LUJiah-XfdM"><img src="https://img.youtube.com/vi/LUJiah-XfdM/maxresdefault.jpg" width="560" alt="Watch the lesson: Dependency Inversion Principle in C#: The Test That Emails Customers"></a>
+
 ▶ **Watch the lesson:** [Dependency Inversion Principle in C#: The Test That Emails Customers](https://www.youtube.com/watch?v=LUJiah-XfdM)
 
 A quick test of the checkout passes, but it calls the real email sender: in the live shop, a real customer would get a confirmation for an order they never placed. We run real code with that bug (in the demo, the email is printed, not sent), see how a checkout that creates its own email sender can't be run without it, and fix it with the Dependency Inversion Principle: the checkout owns an interface, and email, text messages and a test fake all plug into it. Then dependency inversion versus dependency injection, and how .NET wires it all up for you. Three interview questions at the end, with time to think.
 
 ## The code
 
-Every file here is exactly the code shown in the video.
+> [!TIP]
+> Every file here is exactly the code shown in the video.
 
 | Folder | What it is |
 |---|---|
@@ -45,4 +50,9 @@ dotnet test DependencyInversion.Tests
 2. Make an INotifier interface, pass it to the Checkout's constructor, and test with a FakeNotifier.
 3. Add an SmsNotifier for the live shop, without editing the Checkout.
 
-Setup: a .NET 10 console project, with implicit usings on. Build the before and after examples as separate projects.
+> [!NOTE]
+> **Setup:** a .NET 10 console project, with implicit usings on. Build the before and after examples as separate projects.
+
+---
+
+<sub>[↑ All 5 principles](../README.md#the-lessons) · [← Interface Segregation Principle](../InterfaceSegregation)</sub>
