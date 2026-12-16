@@ -57,4 +57,4 @@ dotnet test DependencyInversion.Tests
 
 <sub>[↑ All 5 principles](../README.md#the-lessons) · [← Interface Segregation Principle](../InterfaceSegregation)</sub>
 
-<sub>More interview revision: ▶ [Git Tutorial, beginner to advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ)</sub>
+<sub>More interview revision: ▶ [Git Tutorial, beginner to advanced, with 100 interview questions](https://www.youtube.com/playlist?list=PLadDtB2JhASQ) · YouTube: [@Ajdcode](https://www.youtube.com/@Ajdcode)</sub>
