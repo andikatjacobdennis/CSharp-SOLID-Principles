@@ -2,9 +2,9 @@
 
 <sub>[↑ All 5 principles](../README.md#the-lessons) · [← Open/Closed Principle](../OpenClosed) · [Interface Segregation Principle →](../InterfaceSegregation)</sub>
 
-<a href="https://www.youtube.com/watch?v=-aRkbetHxw4"><img src="https://img.youtube.com/vi/-aRkbetHxw4/maxresdefault.jpg" width="560" alt="Watch the lesson: Liskov Substitution Principle in C#: When a Square Isn't a Rectangle"></a>
+<a href="https://www.youtube.com/watch?v=-aRkbetHxw4&list=PLZ1Ge2ttG5Uw"><img src="https://img.youtube.com/vi/-aRkbetHxw4/maxresdefault.jpg" width="560" alt="Watch the lesson: Liskov Substitution Principle in C#: When a Square Isn't a Rectangle"></a>
 
-▶ **Watch the lesson:** [Liskov Substitution Principle in C#: When a Square Isn't a Rectangle](https://www.youtube.com/watch?v=-aRkbetHxw4)
+▶ **Watch the lesson:** [Liskov Substitution Principle in C#: When a Square Isn't a Rectangle](https://www.youtube.com/watch?v=-aRkbetHxw4&list=PLZ1Ge2ttG5Uw)
 
 Our banner tool sets every shape to five by four, and the square comes back four by four. We run real code with that bug, see how a Square that inherits from a Rectangle breaks a promise the Rectangle makes, and fix it with the Liskov Substitution Principle: one small shape interface, and records that can't be changed after they're made. Then circles that work everywhere at once, and an array in .NET that shows why you need to know a type's whole contract. Three interview questions at the end, with time to think.
 

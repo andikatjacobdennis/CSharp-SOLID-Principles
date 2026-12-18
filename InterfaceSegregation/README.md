@@ -2,9 +2,9 @@
 
 <sub>[↑ All 5 principles](../README.md#the-lessons) · [← Liskov Substitution Principle](../LiskovSubstitution) · [Dependency Inversion Principle →](../DependencyInversion)</sub>
 
-<a href="https://www.youtube.com/watch?v=M5bdnp1N0sc"><img src="https://img.youtube.com/vi/M5bdnp1N0sc/maxresdefault.jpg" width="560" alt="Watch the lesson: Interface Segregation Principle in C#: Why Does the Scan Screen Offer a Printer That Can't Scan?"></a>
+<a href="https://www.youtube.com/watch?v=M5bdnp1N0sc&list=PLZ1Ge2ttG5Uw"><img src="https://img.youtube.com/vi/M5bdnp1N0sc/maxresdefault.jpg" width="560" alt="Watch the lesson: Interface Segregation Principle in C#: Why Does the Scan Screen Offer a Printer That Can't Scan?"></a>
 
-▶ **Watch the lesson:** [Interface Segregation Principle in C#: Why Does the Scan Screen Offer a Printer That Can't Scan?](https://www.youtube.com/watch?v=M5bdnp1N0sc)
+▶ **Watch the lesson:** [Interface Segregation Principle in C#: Why Does the Scan Screen Offer a Printer That Can't Scan?](https://www.youtube.com/watch?v=M5bdnp1N0sc&list=PLZ1Ge2ttG5Uw)
 
 The office app's scan screen lists every machine, and one of them always fails. We run real code with that bug, see how one big interface forced a basic printer to promise it could scan, and fix it with the Interface Segregation Principle: small interfaces for each job, and each machine implements only the jobs it can really do. Then a scan-only machine that needs no fake methods, and how .NET's collection interfaces follow the same idea. Three interview questions at the end, with time to think.
 

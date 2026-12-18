@@ -2,9 +2,9 @@
 
 <sub>[↑ All 5 principles](../README.md#the-lessons) · [Open/Closed Principle →](../OpenClosed)</sub>
 
-<a href="https://www.youtube.com/watch?v=7OYDh6IbmHo"><img src="https://img.youtube.com/vi/7OYDh6IbmHo/maxresdefault.jpg" width="560" alt="Watch the lesson: Single Responsibility Principle in C#: Why Did a Tidier Receipt Change the Price?"></a>
+<a href="https://www.youtube.com/watch?v=7OYDh6IbmHo&list=PLZ1Ge2ttG5Uw"><img src="https://img.youtube.com/vi/7OYDh6IbmHo/maxresdefault.jpg" width="560" alt="Watch the lesson: Single Responsibility Principle in C#: Why Did a Tidier Receipt Change the Price?"></a>
 
-▶ **Watch the lesson:** [Single Responsibility Principle in C#: Why Did a Tidier Receipt Change the Price?](https://www.youtube.com/watch?v=7OYDh6IbmHo)
+▶ **Watch the lesson:** [Single Responsibility Principle in C#: Why Did a Tidier Receipt Change the Price?](https://www.youtube.com/watch?v=7OYDh6IbmHo&list=PLZ1Ge2ttG5Uw)
 
 The design team asked for tidier receipts, and customers started being charged the wrong amount. We run real code with that bug, see how one private helper shared by two jobs carried a receipt change into the price, and fix it with the Single Responsibility Principle: one class for each reason to change. Then what the principle doesn't mean, how far to split, and how .NET separates its own jobs. Three interview questions at the end, with time to think.
 

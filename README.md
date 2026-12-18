@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=Ab4CWEE7f7k"><img src="https://img.youtube.com/vi/Ab4CWEE7f7k/maxresdefault.jpg" width="560" alt="Start here: SOLID Principles in C#: What They Are, and How to Revise Them Before an Interview"></a><br>
-  <sub>▶ <b>Start here:</b> <a href="https://www.youtube.com/watch?v=Ab4CWEE7f7k">SOLID Principles in C#: What They Are, and How to Revise Them Before an Interview</a> · <a href="https://www.youtube.com/playlist?list=PLZ1Ge2ttG5Uw">the whole playlist</a></sub>
+  <a href="https://www.youtube.com/watch?v=Ab4CWEE7f7k&list=PLZ1Ge2ttG5Uw"><img src="https://img.youtube.com/vi/Ab4CWEE7f7k/maxresdefault.jpg" width="560" alt="Start here: SOLID Principles in C#: What They Are, and How to Revise Them Before an Interview"></a><br>
+  <sub>▶ <b>Start here:</b> <a href="https://www.youtube.com/watch?v=Ab4CWEE7f7k&list=PLZ1Ge2ttG5Uw">SOLID Principles in C#: What They Are, and How to Revise Them Before an Interview</a> · <a href="https://www.youtube.com/playlist?list=PLZ1Ge2ttG5Uw">the whole playlist</a></sub>
 </p>
 
 > [!TIP]
@@ -35,11 +35,11 @@ Click a principle's name for its code and exercises, or a picture to watch its v
 
 | | Principle | The bug it fixes | Video |
 | :---: | --- | --- | :---: |
-| **S** | **[Single Responsibility Principle](SingleResponsibility)** | The design team asked for tidier receipts, and customers started being charged the wrong amount. | <a href="https://www.youtube.com/watch?v=7OYDh6IbmHo"><img src="https://img.youtube.com/vi/7OYDh6IbmHo/mqdefault.jpg" width="160" alt="Watch: Single Responsibility Principle in C#: Why Did a Tidier Receipt Change the Price?"></a> |
-| **O** | **[Open/Closed Principle](OpenClosed)** | A Black Friday discount went live, and the shop's own staff quietly lost their bigger discount. | <a href="https://www.youtube.com/watch?v=F5H1lK4vFCw"><img src="https://img.youtube.com/vi/F5H1lK4vFCw/mqdefault.jpg" width="160" alt="Watch: Open/Closed Principle in C#: Why Did Staff Lose Their Discount on Black Friday?"></a> |
-| **L** | **[Liskov Substitution Principle](LiskovSubstitution)** | Our banner tool sets every shape to five by four, and the square comes back four by four. | <a href="https://www.youtube.com/watch?v=-aRkbetHxw4"><img src="https://img.youtube.com/vi/-aRkbetHxw4/mqdefault.jpg" width="160" alt="Watch: Liskov Substitution Principle in C#: When a Square Isn't a Rectangle"></a> |
-| **I** | **[Interface Segregation Principle](InterfaceSegregation)** | The office app's scan screen lists every machine, and one of them always fails. | <a href="https://www.youtube.com/watch?v=M5bdnp1N0sc"><img src="https://img.youtube.com/vi/M5bdnp1N0sc/mqdefault.jpg" width="160" alt="Watch: Interface Segregation Principle in C#: Why Does the Scan Screen Offer a Printer That Can't Scan?"></a> |
-| **D** | **[Dependency Inversion Principle](DependencyInversion)** | A quick test of the checkout passes, but it calls the real email sender: in the live shop, a real customer would get a confirmation for an order they never placed. | <a href="https://www.youtube.com/watch?v=LUJiah-XfdM"><img src="https://img.youtube.com/vi/LUJiah-XfdM/mqdefault.jpg" width="160" alt="Watch: Dependency Inversion Principle in C#: The Test That Emails Customers"></a> |
+| **S** | **[Single Responsibility Principle](SingleResponsibility)** | The design team asked for tidier receipts, and customers started being charged the wrong amount. | <a href="https://www.youtube.com/watch?v=7OYDh6IbmHo&list=PLZ1Ge2ttG5Uw"><img src="https://img.youtube.com/vi/7OYDh6IbmHo/mqdefault.jpg" width="160" alt="Watch: Single Responsibility Principle in C#: Why Did a Tidier Receipt Change the Price?"></a> |
+| **O** | **[Open/Closed Principle](OpenClosed)** | A Black Friday discount went live, and the shop's own staff quietly lost their bigger discount. | <a href="https://www.youtube.com/watch?v=F5H1lK4vFCw&list=PLZ1Ge2ttG5Uw"><img src="https://img.youtube.com/vi/F5H1lK4vFCw/mqdefault.jpg" width="160" alt="Watch: Open/Closed Principle in C#: Why Did Staff Lose Their Discount on Black Friday?"></a> |
+| **L** | **[Liskov Substitution Principle](LiskovSubstitution)** | Our banner tool sets every shape to five by four, and the square comes back four by four. | <a href="https://www.youtube.com/watch?v=-aRkbetHxw4&list=PLZ1Ge2ttG5Uw"><img src="https://img.youtube.com/vi/-aRkbetHxw4/mqdefault.jpg" width="160" alt="Watch: Liskov Substitution Principle in C#: When a Square Isn't a Rectangle"></a> |
+| **I** | **[Interface Segregation Principle](InterfaceSegregation)** | The office app's scan screen lists every machine, and one of them always fails. | <a href="https://www.youtube.com/watch?v=M5bdnp1N0sc&list=PLZ1Ge2ttG5Uw"><img src="https://img.youtube.com/vi/M5bdnp1N0sc/mqdefault.jpg" width="160" alt="Watch: Interface Segregation Principle in C#: Why Does the Scan Screen Offer a Printer That Can't Scan?"></a> |
+| **D** | **[Dependency Inversion Principle](DependencyInversion)** | A quick test of the checkout passes, but it calls the real email sender: in the live shop, a real customer would get a confirmation for an order they never placed. | <a href="https://www.youtube.com/watch?v=LUJiah-XfdM&list=PLZ1Ge2ttG5Uw"><img src="https://img.youtube.com/vi/LUJiah-XfdM/mqdefault.jpg" width="160" alt="Watch: Dependency Inversion Principle in C#: The Test That Emails Customers"></a> |
 
 ## How every lesson works
 
